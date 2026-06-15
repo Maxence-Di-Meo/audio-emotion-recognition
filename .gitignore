@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large or generated data artifacts
+data/
+emotion.csv
+data_path.csv
+recorded_audio.npy
+*.pickle
+*.pkl
+
+# Large trained weights kept locally
+*.h5
+*.keras
+
+# Local audio samples
+test/
+*.wav
+*.mp3
